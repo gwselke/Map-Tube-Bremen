@@ -1,4 +1,4 @@
-A Map::Tube implementation for the Bremen-Niedersachsen Regio S-Bahn.
+A Map::Tube implementation for the Bremen-Niedersachsen Regio-S-Bahn and trams.
 
 This module allows to find the shortest route between any two given tube
 stations in Bremen and surrounding Niedersachsen. This covers regional

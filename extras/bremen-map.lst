@@ -1,5 +1,6 @@
-;Bremen/Niedersachsen Regio-S-Bahn:hb
+;Bremen/Niedersachsen Regio-S-Bahn and Tram:hb
 #
+# Regio-S-Bahn
 :RS1:#00489A
 Farge
 Turnerstraße
@@ -16,7 +17,7 @@ Burg
 Oslebshausen
 Walle
 Bremen Hbf
-Sebaldsbrück
+Bf Sebaldsbrück
 Mahndorf
 Achim
 Baden (Verden)
@@ -88,3 +89,300 @@ Oldenburg Hbf
 Hude
 Delmenhorst
 Bremen Hbf
+# Tram
+:1:#00A651
+Huchting Roland-Center
+Norderländer Str.
+Bardenflethstr.
+Solinger Str.
+Duckwitzstr.
+Neuenlander Str.
+Pappelstr.
+Hochschule Bremen
+Westerstr.
+Am Brill
+Am Wall
+Bremen Hbf
+Rembertistr.
+Am Dobben
+Parkstr.
+Hollerallee
+St.-Joseph-Stift
+Metzer Str.
+Kirchbachstr.
+Kurfürstenallee
+Barbarossastr.
+Julius-Brecht-Allee
+Polizeipräsidium
+Wilhelm-Leuschner-Str.
+Berliner Freiheit
+Carl-Goerdeler-Str.
+Dietrich-Bonhoeffer-Str.
+Kurt-Huber-Str.
+Erkelenzer Str.
+Mülheimer Str.
+Düsseldorfer Str.
+Osterholzer Landstr.
+Ellenerbrokstr.
+Graubündener Str.
+Osterholz Schweizer Eck
+Engadiner Str.
+Neuwieder Str.
+Tenever-Zentrum
+Teneverstr.
+Werner-Steenken-Str.
+Weserpark
+Weserpark-Süd
+Nußhorn
+Mahndorf
+:2:#0166B3
+Gröpelingen
+Lindenhofstr.
+Moorstr.
+Altenescher Str.
+Waller Friedhof
+Waller Str.
+Walle
+Gustavstr.
+Utbremer Str.
+Wartburgstr.
+Hansestr.
+Haferkamp
+Lloydstr.
+Doventor
+Radio Bremen
+Am Brill
+Obernstr.
+Domsheide
+Theater am Goetheplatz
+Ulrichsplatz
+Sielwall
+Brunnenstr.
+St.-Jürgen-Str.
+Am Hulsberg
+Bei den Drei Pfählen
+Bennigsenstr.
+Ludwig-Quidde-Str.
+Malerstr.
+Förenstr.
+Bf Sebaldsbrück
+Trinidadstr.
+Schloßparkstr.
+Sebaldsbrück
+:3:#00ADEE
+Gröpelingen
+Kap-Horn-Str.
+Waterfront
+Goosestr.
+Grasberger Str.
+Jadestr.
+Emder Str.
+Waller Ring
+Elisabethstr.
+Grenzstr.
+Hansator
+Konsul-Smidt-Str.
+Europahafen
+Eduard-Schopf-Allee
+Radio Bremen
+Am Brill
+Obernstr.
+Domsheide
+Theater am Goetheplatz
+Ulrichsplatz
+Sielwall
+Brunnenstr.
+St.-Jürgen-Str.
+Weserstadion
+Nienburger Str.
+Stader Str./Hamburger Str.
+Georg-Bitter-Str.
+Hohwisch
+Weserwehr
+:4:#EE1D25
+Lilienthal
+Kutscher Behrens
+Auf dem Kamp
+Schoofmoor
+Timkenweg
+Moorhauser Landstr.
+Lilienthal Mitte
+Feldhäuser Str.
+Trupe
+Truperdeich
+Borgfeld
+Daniel-Jacobs-Allee
+Am Lehester Deich
+Höger Weg
+Peter-Henlein-Str.
+Kopernikusstr.
+Werner-von-Siemens-Str.
+Horner Mühle
+Vorstr.
+Horn
+Bgm.-Spitta-Allee
+Focke-Museum
+Friedhofstr.
+Kirchbachstr.
+Metzer Str.
+St.-Joseph-Stift
+Hollerallee
+Parkstr.
+Am Dobben
+Rembertistr.
+Bremen Hbf
+Herdentor
+Schüsselkorb
+Domsheide
+Wilhelm-Kaisen-Brücke
+Theater am Leibnizplatz
+Rotes-Kreuz-Krankenhaus
+Schwankhalle
+Kirchweg
+Rosenpfad
+Am Dammacker
+Huckelriede
+Sielhof
+Robert-Koch-Str.
+Klinikum Links der Weser
+Kattenturm Mitte
+Heukämpendamm
+Twiedelftsweg
+Arsten
+:4S:#EE1D25
+Lilienthal
+Kutscher Behrens
+Auf dem Kamp
+Schoofmoor
+Timkenweg
+Moorhauser Landstr.
+Lilienthal Mitte
+Feldhäuser Str.
+Trupe
+Truperdeich
+Borgfeld
+Kopernikusstr.
+Horner Mühle
+Vorstr.
+Horn
+Kirchbachstr.
+Metzer Str.
+St.-Joseph-Stift
+Hollerallee
+Parkstr.
+Am Dobben
+Rembertistr.
+Bremen Hbf
+Herdentor
+Schüsselkorb
+Domsheide
+Wilhelm-Kaisen-Brücke
+Theater am Leibnizplatz
+Rotes-Kreuz-Krankenhaus
+Schwankhalle
+Kirchweg
+Rosenpfad
+Am Dammacker
+Huckelriede
+Sielhof
+Robert-Koch-Str.
+Klinikum Links der Weser
+Kattenturm Mitte
+Heukämpendamm
+Twiedelftsweg
+Arsten
+:5:#00AAB8
+Gröpelingen
+Waterfront
+Waller Ring
+Elisabethstr.
+Grenzstr.
+Hansator
+Konsul-Smidt-Str.
+Europahafen
+Eduard-Schopf-Allee
+Daniel-v.-Büren-Str.
+Falkenstr.
+Bremen Hbf
+Bremen Hbf Nord/Messe
+Bürgerpark
+:6:#FECA07
+Universität-Nord
+Universität/Zentralbereich
+Universität-Süd
+Lise-Meitner-Str.
+Berufsbildungswerk
+Riensberg
+Wätjenstr.
+Emmastr.
+H.-H.-Meier-Allee
+Joseph-Haydn-Str.
+Brahmsstr.
+Am Stern
+Bremen Hbf Nord/Messe
+Herdentor
+Schüsselkorb
+Domsheide
+Wilhelm-Kaisen-Brücke
+Theater am Leibnizplatz
+Gastfeldstr.
+BSAG-Zentrum
+Neuenlander Kämpe
+Flughafen
+Flughafen-Süd
+:8:#8BC63F
+Huchting Roland-Center
+Norderländer Str.
+Bardenflethstr.
+Solinger Str.
+Duckwitzstr.
+Neuenlander Str.
+Pappelstr.
+Hochschule Bremen
+Westerstr.
+Am Neuen Markt
+Wilhelm-Kaisen-Brücke
+Domsheide
+Schüsselkorb
+Herdentor
+Bremen Hbf
+Bremen Hbf Nord/Messe
+Am Stern
+Brahmsstr.
+Bulthauptstr.
+Crüsemannallee
+Busestr.
+Kulenkampffallee
+:10:#303192
+Gröpelingen
+Lindenhofstr.
+Moorstr.
+Altenescher Str.
+Waller Friedhof
+Waller Str.
+Walle
+Gustavstr.
+Utbremer Str.
+Wartburgstr.
+Hansestr.
+Haferkamp
+Doventorsteinweg
+Daniel-v.-Büren-Str.
+Falkenstr.
+Bremen Hbf
+Rembertistr.
+Am Dobben
+Humboldtstr.
+Sielwall
+Brunnenstr.
+St.-Jürgen-Str.
+Am Hulsberg
+Bei den Drei Pfählen
+Bennigsenstr.
+Ludwig-Quidde-Str.
+Malerstr.
+Förenstr.
+Bf Sebaldsbrück
+Trinidadstr.
+Schloßparkstr.
+Sebaldsbrück

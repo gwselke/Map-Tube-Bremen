@@ -14,13 +14,13 @@ use version 0.77 ( );
 use strict;
 use warnings;
 
-our $VERSION = version->declare('v0.1.0');
+our $VERSION = version->declare('v0.1.1');
 
 =encoding utf8
 
 =head1 NAME
 
-Map::Tube::Bremen - Interface to the Bremen-Niedersachsen Regio S-Bahn.
+Map::Tube::Bremen - Interface to the Bremen-Niedersachsen Regio-S-Bahn and trams.
 
 =cut
 
@@ -43,9 +43,9 @@ with 'Map::Tube';
 
 =head1 DESCRIPTION
 
-This module allows to find the shortest route between any two given tube
-stations in Bremen and surrounding Niedersachsen. This covers regional
-trains; no underground lines proper exist in the area.
+This module allows to find the shortest route between any two given Regio-S-Bahn
+and tram stations in Bremen and surrounding Niedersachsen. No underground lines
+proper exist in the area.
 
 All interesting methods are provided by the role L<Map::Tube>.
 
@@ -94,8 +94,9 @@ Gisbert W. Selke, TapirSoft Selke & Selke GbR <gws@cpan.org>
 
 =head1 COPYRIGHT AND LICENCE
 
-The data for the XML file were taken from the Wikipedia page
-L<https://de.wikipedia.org/wiki/Regio-S-Bahn_Bremen/Niedersachsen>.
+The data for the XML file were excerpted from the Wikipedia page
+L<https://de.wikipedia.org/wiki/Regio-S-Bahn_Bremen/Niedersachsen> and from
+L<https://www.bsag.de/fahrplan/linien-und-fahrplaene>.
 The module itself is free software; you may redistribute and/or modify it
 under the same terms as Perl itself.
 

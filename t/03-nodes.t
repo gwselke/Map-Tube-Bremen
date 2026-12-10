@@ -20,7 +20,7 @@ my $map = new_ok( 'Map::Tube::Bremen' );
 #   print STDERR "*******\n";
 # }
 
-is( $map->name( ), 'Bremen/Niedersachsen Regio-S-Bahn', 'Name of map does not match' );
+is( $map->name( ), 'Bremen/Niedersachsen Regio-S-Bahn and Tram', 'Name of map does not match' );
 
 eval { $map->get_node_by_name('XYZ'); };
 like( $@, qr/\QMap::Tube::get_node_by_name(): ERROR: Invalid Station Name [XYZ]\E/, 'Node XYZ should not exist' );
@@ -48,7 +48,7 @@ like( $@, qr/\QMap::Tube::get_node_by_name(): ERROR: Invalid Station Name [XYZ]\
   isa_ok( $stationref, 'ARRAY' );
   my @stations = @{ $stationref };
   isa_ok( ref($stations[0]), 'Map::Tube::Node' );
-  is( scalar(@stations), 64, 'Number of stations incorrect for map' );
+  is( scalar(@stations), 223, 'Number of stations incorrect for map' );
   like( join( ',', sort map { $_->name( ) } @stations ),  qr(^Achim.*W.sting$), 'Stations not correct for map' );
 }
 
